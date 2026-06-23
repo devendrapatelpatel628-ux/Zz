@@ -225,13 +225,7 @@ export default function ProxyManager({ onBack }: ProxyManagerProps) {
                     <textarea
                       value={importText}
                       onChange={(e) => setImportText(e.target.value)}
-                      placeholder={`Supported formats:
-host:port
-host:port:username:password
-socks5://host:port
-socks5://user:pass@host:port
-http://host:port
-mtproto://host:port`}
+                      placeholder={`Supported formats:\nhost:port\nhost:port:username:password\nsocks5://host:port\nsocks5://user:pass@host:port\nhttp://host:port\nmtproto://host:port`}
                       className="w-full h-40 px-4 py-3 bg-black/30 border border-white/10 rounded-xl text-white placeholder-slate-600 font-mono text-sm focus:outline-none focus:border-purple-500/50 resize-none"
                     />
                   </div>

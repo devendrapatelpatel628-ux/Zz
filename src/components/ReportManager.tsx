@@ -452,10 +452,7 @@ export default function ReportManager({ onBack }: ReportManagerProps) {
                     <textarea
                       value={targets}
                       onChange={(e) => setTargets(e.target.value)}
-                      placeholder={`@username1
-@spammer_account  
-t.me/bad_channel
-user_id_123456`}
+                      placeholder={`@username1\n@spammer_account  \nt.me/bad_channel\nuser_id_123456`}
                       className="w-full h-32 px-4 py-3 bg-black/30 border border-white/10 rounded-xl text-white placeholder-slate-600 font-mono text-sm focus:outline-none focus:border-red-500/50 resize-none"
                     />
                     <p className="text-xs text-slate-500 mt-2">
@@ -463,7 +460,7 @@ user_id_123456`}
                     </p>
                   </div>
 
-                  {/* Report Description - NEW */}
+                  {/* Report Description */}
                   <div className="bg-slate-900/60 backdrop-blur-xl border border-white/5 rounded-2xl p-6">
                     <div className="flex items-center justify-between mb-2">
                       <label className="text-sm font-medium text-slate-300 flex items-center gap-2">
@@ -487,9 +484,7 @@ user_id_123456`}
                           setReportDescription(e.target.value);
                         }
                       }}
-                      placeholder="Describe why you're reporting this account...
-
-Example: This account has been sending me spam messages daily for the past week. They're promoting fake cryptocurrency investments and trying to scam people out of their money. I've blocked them multiple times but they keep creating new accounts."
+                      placeholder="Describe why you're reporting this account..."
                       className="w-full h-40 px-4 py-3 bg-black/30 border border-white/10 rounded-xl text-white placeholder-slate-600 text-sm focus:outline-none focus:border-red-500/50 resize-none"
                     />
                     {/* Character progress bar */}
